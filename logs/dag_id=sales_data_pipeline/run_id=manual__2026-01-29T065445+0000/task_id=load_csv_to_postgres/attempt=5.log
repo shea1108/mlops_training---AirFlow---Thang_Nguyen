@@ -1,0 +1,13 @@
+{"timestamp":"2026-01-29T10:31:50.038378Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-01-29T10:31:50.039298Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sales_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-01-29T10:31:50.114800Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/sales_pipeline.py","lineno":3,"logger":"py.warnings"}
+{"timestamp":"2026-01-29T10:31:50.115010Z","level":"warning","event":"The `airflow.operators.bash.BashOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.bash.BashOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/sales_pipeline.py","lineno":4,"logger":"py.warnings"}
+{"timestamp":"2026-01-29T10:31:50.141641Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.141976Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.142381Z","level":"info","event":"Current task name:load_csv_to_postgres","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.142652Z","level":"info","event":"Dag name:sales_data_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.164913Z","level":"info","event":"Loaded 9 rows to PostgreSQL","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.165247Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":216}
+{"timestamp":"2026-01-29T10:31:50.183662Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.184082Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-01-29T10:31:50.184420Z","level":"info","event":"Task operator:<Task(PythonOperator): load_csv_to_postgres>","logger":"task.stdout"}

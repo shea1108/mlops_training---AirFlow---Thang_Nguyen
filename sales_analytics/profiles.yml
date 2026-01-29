@@ -1,0 +1,12 @@
+sales_analytics:
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: postgres
+      password: "123456"
+      port: 5432
+      dbname: data_engineering_exercise
+      schema: analytics
+      threads: 1
+  target: dev
